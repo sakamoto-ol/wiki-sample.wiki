@@ -1,2 +1,2 @@
-* Home
-  * Sub
+* [Home](Home)
+  * [Sub](Sub)
